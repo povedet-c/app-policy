@@ -431,3 +431,4 @@
 2025-12-26 09:20:10 update configs for prod
 2025-06-14 01:39:48 fix null pointer
 2025-05-30 04:06:14 remove unused import
+2025-11-13 20:17:50 better error handling
